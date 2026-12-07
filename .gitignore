@@ -1,0 +1,10 @@
+
+target/
+*.class
+.idea/
+.vscode/
+*.iml
+
+# Keep credentials private
+.env
+*.properties
